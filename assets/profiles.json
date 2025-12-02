@@ -1,0 +1,77 @@
+{
+  "profiles": [
+    {
+      "id": "1",
+      "name": "Sarah Johnson",
+      "age": 28,
+      "imageUrl": "https://i.pravatar.cc/300?img=1",
+      "shortBio": "Passionate software engineer with a love for clean code and innovative solutions.",
+      "fullBio": "I'm a software engineer with over 5 years of experience in mobile and web development. I specialize in Flutter and React, and I'm passionate about creating user-friendly applications that make a difference. When I'm not coding, you'll find me hiking in the mountains or reading the latest tech blogs. I believe in continuous learning and always staying curious about new technologies.",
+      "interests": ["Flutter", "Mobile Development", "UI/UX Design", "Hiking", "Reading"]
+    },
+    {
+      "id": "2",
+      "name": "Michael Chen",
+      "age": 32,
+      "imageUrl": "https://i.pravatar.cc/300?img=12",
+      "shortBio": "Full-stack developer and tech enthusiast who loves building scalable applications.",
+      "fullBio": "With a background in computer science and 8 years of industry experience, I've worked on everything from small startups to large enterprise applications. I'm particularly interested in cloud architecture and microservices. In my free time, I enjoy playing guitar, cooking Asian cuisine, and contributing to open-source projects. I'm always eager to collaborate and share knowledge with fellow developers.",
+      "interests": ["Backend Development", "Cloud Computing", "Music", "Cooking", "Open Source"]
+    },
+    {
+      "id": "3",
+      "name": "Emily Rodriguez",
+      "age": 26,
+      "imageUrl": "https://i.pravatar.cc/300?img=5",
+      "shortBio": "Creative designer and frontend developer passionate about beautiful user experiences.",
+      "fullBio": "I'm a designer-turned-developer who believes that great products are born from the perfect marriage of design and functionality. I've been working in the tech industry for 4 years, focusing on creating intuitive and visually appealing user interfaces. My design philosophy centers around simplicity and user empathy. Outside of work, I love photography, traveling, and exploring new coffee shops in the city.",
+      "interests": ["UI/UX Design", "Frontend Development", "Photography", "Travel", "Coffee"]
+    },
+    {
+      "id": "4",
+      "name": "David Kim",
+      "age": 35,
+      "imageUrl": "https://i.pravatar.cc/300?img=8",
+      "shortBio": "Senior architect and team lead with expertise in distributed systems and DevOps.",
+      "fullBio": "I've spent the last 12 years building and scaling applications that serve millions of users. My expertise lies in system architecture, performance optimization, and team leadership. I'm passionate about mentoring junior developers and fostering a culture of technical excellence. When I'm not architecting systems, I enjoy playing basketball, reading science fiction, and spending time with my family.",
+      "interests": ["System Architecture", "DevOps", "Leadership", "Basketball", "Science Fiction"]
+    },
+    {
+      "id": "5",
+      "name": "Jessica Williams",
+      "age": 29,
+      "imageUrl": "https://i.pravatar.cc/300?img=9",
+      "shortBio": "Data scientist and machine learning engineer exploring the future of AI.",
+      "fullBio": "I'm a data scientist with a PhD in Machine Learning, working on cutting-edge AI applications. My research focuses on natural language processing and computer vision. I've published several papers and love sharing my knowledge through conferences and workshops. Beyond work, I'm an avid runner, yoga enthusiast, and I enjoy experimenting with new recipes in the kitchen.",
+      "interests": ["Machine Learning", "Data Science", "AI Research", "Running", "Yoga"]
+    },
+    {
+      "id": "6",
+      "name": "Alex Thompson",
+      "age": 31,
+      "imageUrl": "https://i.pravatar.cc/300?img=11",
+      "shortBio": "Product manager and entrepreneur with a vision for innovative tech solutions.",
+      "fullBio": "I've been in the tech industry for 9 years, starting as a developer and transitioning into product management. I've launched multiple successful products and love the challenge of balancing user needs with business goals. I'm passionate about agile methodologies and user-centered design. In my spare time, I enjoy rock climbing, playing chess, and writing about product strategy on my blog.",
+      "interests": ["Product Management", "Entrepreneurship", "Rock Climbing", "Chess", "Writing"]
+    },
+    {
+      "id": "7",
+      "name": "Maria Garcia",
+      "age": 27,
+      "imageUrl": "https://i.pravatar.cc/300?img=20",
+      "shortBio": "Mobile developer specializing in iOS and Flutter, creating delightful mobile experiences.",
+      "fullBio": "I'm a mobile developer with 5 years of experience building native iOS and cross-platform Flutter applications. I'm passionate about creating smooth, performant mobile experiences that users love. I stay up-to-date with the latest mobile development trends and best practices. When I'm not coding, I enjoy painting, attending tech meetups, and exploring the local food scene.",
+      "interests": ["iOS Development", "Flutter", "Mobile Apps", "Painting", "Food"]
+    },
+    {
+      "id": "8",
+      "name": "James Wilson",
+      "age": 33,
+      "imageUrl": "https://i.pravatar.cc/300?img=15",
+      "shortBio": "Security engineer and ethical hacker dedicated to keeping applications safe.",
+      "fullBio": "I'm a cybersecurity expert with 10 years of experience in application security and penetration testing. I help companies identify and fix security vulnerabilities before they become problems. I'm certified in multiple security frameworks and regularly speak at security conferences. Outside of work, I enjoy playing video games, learning about cryptography, and practicing martial arts.",
+      "interests": ["Cybersecurity", "Ethical Hacking", "Gaming", "Cryptography", "Martial Arts"]
+    }
+  ]
+}
+
